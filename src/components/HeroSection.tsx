@@ -73,7 +73,7 @@ export const HeroSection: React.FC = () => {
           playsInline
           className="h-screen w-auto max-w-none object-contain origin-right scale-95 md:scale-[0.98] lg:scale-100"
         >
-          <source src="/videos/hero.mp4" type="video/mp4" />
+          <source src="./videos/My ai2.mp4" type="video/mp4" />
         </video>
 
         {/* Seamless Soft Left Edge Blend */}
@@ -118,7 +118,7 @@ export const HeroSection: React.FC = () => {
             className="text-xs sm:text-sm font-semibold tracking-[0.35em] uppercase text-[#EAD8C7] hover:opacity-75 transition-opacity"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            THENNARASI.
+            THENNARASI
           </a>
 
           {/* Navigation Links */}

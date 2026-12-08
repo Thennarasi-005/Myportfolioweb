@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 import type { Variants } from 'framer-motion';
-import aboutImg from '../assets/meee.jpeg';
+import aboutImg from '../assets/me2.jpeg';
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
