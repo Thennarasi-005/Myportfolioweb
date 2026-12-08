@@ -194,7 +194,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[10px] sm:text-[11px] md:text-xs font-normal tracking-[0.28em] uppercase text-[#C4B29E]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                PYTHON FULL STACK DEVELOPER <span className="text-[#8C6D4F] mx-1">•</span> DJANGO <span className="text-[#8C6D4F] mx-1">•</span> REACT.JS
+                FULL STACK DEVELOPER <span className="text-[#8C6D4F] mx-1">•</span> PYTHON <span className="text-[#8C6D4F] mx-1">•</span> REACT.JS  <span className="text-[#8C6D4F] mx-1">•</span> DJANGO
               </p>
             </motion.div>
 

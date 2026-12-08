@@ -30,11 +30,11 @@ const projects: Project[] = [
   {
     number: '02',
     title: 'Event Ticket Booking System',
-    category: 'FRONTEND / WEB APPLICATION',
+    category: 'FULL STACK / WEB APPLICATION',
     description:
       'Responsive event booking site with interactive event cards and a client-side validated booking form. JavaScript handles the booking logic, and CSS media queries keep it smooth on mobile and desktop.',
     githubUrl: 'https://github.com/Thennarasi-005',
-    tech: ['HTML5', 'CSS3', 'JavaScript'],
+    tech: ['HTML5', 'CSS3', 'JavaScript','React.js'],
     metrics: [
       { label: 'FORMS', value: 'Client-side Validation' },
       { label: 'LAYOUT', value: 'Mobile + Desktop' },
@@ -55,6 +55,19 @@ const projects: Project[] = [
       { label: 'DEVICES', value: 'Fully Responsive' },
     ],
   },
+  {
+  number: '04',
+  title: 'Foodie - Online Food Ordering Website',
+  category: 'FULL STACK / WEB APPLICATION',
+  description: 'Responsive food delivery and ordering platform featuring interactive menu browsing, cart management, and order placement. Built with a clean front-end interface backed by Python, Django, and MySQL for handling menu items and user orders.',
+  githubUrl: 'https://github.com/Thennarasi-005',
+  tech: ['HTML5', 'CSS3', 'JavaScript', 'Python', 'Django', 'MySQL'],
+  metrics: [
+    { label: 'FEATURES', value: 'Menu & Cart System' },
+    { label: 'LAYOUT', value: 'Mobile + Desktop' },
+    { label: 'BACKEND', value: 'Django + MySQL' },
+  ],
+},
 ];
 
 export const ProjectsSection: React.FC = () => {
