@@ -89,8 +89,8 @@ export const ContactSection: React.FC = () => {
                 className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-relaxed max-w-md"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                I'm looking for a junior full stack role.
-                Send a message and I'll reply soon.
+                <b>I'm looking for a junior full stack role.
+                Send a message and I'll reply soon.</b>
               </p>
 
               <div
@@ -101,14 +101,14 @@ export const ContactSection: React.FC = () => {
                   className="block hover:text-[#D4AF37]"
                   href="mailto:thennarasi.mcs@gmail.com"
                 >
-                  thennarasi.mcs@gmail.com
+                  <b>thennarasi.mcs@gmail.com</b>
                 </a>
 
                 <a
                   className="block hover:text-[#D4AF37]"
                   href="tel:+919742230505"
                 >
-                  +91 9742230505
+                  <b>+91 9742230505</b>
                 </a>
 
                 <a
@@ -117,7 +117,7 @@ export const ContactSection: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  GitHub
+                  <b>GitHub</b>
                 </a>
 
                 <a
@@ -126,7 +126,7 @@ export const ContactSection: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  LinkedIn
+                  <b>LinkedIn</b>
                 </a>
               </div>
             </div>
@@ -275,7 +275,7 @@ export const ContactSection: React.FC = () => {
           </span>
 
           <span className="text-[10px] font-mono text-[#8C6D4F]">
-            © {new Date().getFullYear()} • PYTHON FULL STACK DEVELOPER
+            © {new Date().getFullYear()} •  FULL STACK DEVELOPER
           </span>
 
         </div>
